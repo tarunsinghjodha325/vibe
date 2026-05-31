@@ -43,8 +43,8 @@ export default function WelcomePage() {
       <Header />
       <div className="max-w-5xl mx-auto px-6 py-10">
         <div className="text-center mb-10 animate-fade-in-up">
-          <p className="text-xs font-semibold text-orange-500 mb-2">✦ Welcome to CareerVibe, {firstName}! 👋</p>
-          <h1 className="text-3xl font-bold text-gray-900 mb-2">What would you like help with today?</h1>
+          <p className="text-xs font-semibold text-orange-500 mb-2">✦ GETTING STARTED</p>
+          <h1 className="text-3xl font-bold text-gray-900 mb-2">Welcome, {firstName}!</h1>
           <p className="text-gray-500 text-sm">Choose your goal and we'll personalize your experience.</p>
         </div>
 

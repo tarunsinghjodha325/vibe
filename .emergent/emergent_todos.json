@@ -1,34 +1,34 @@
 [
   {
-    "content": "Phase 1: All POC tests completed",
+    "content": "Welcome Page: Update greeting + add 3 goal cards + Security section + Trust badges",
     "status": "completed"
   },
   {
-    "content": "Phase 2: Design guidelines obtained",
-    "status": "completed"
+    "content": "Dashboard: Add Customize Home button + update credits to 1,250 + show 5 skills instead of 3",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: Install backend & frontend dependencies",
-    "status": "completed"
+    "content": "AI Job Match: Add 4 filter dropdowns + right sidebar with Match Overview + Job Alert toggle",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: Build backend (FastAPI + MongoDB + Gemini)",
-    "status": "completed"
+    "content": "Job Cards: Add checkboxes + skill tags + 'Why great match' section + 'Missing Skills' tags",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: Build frontend (all 10+ screens)",
-    "status": "completed"
+    "content": "Career Path: Add Saved Paths button + AI Coaching CTA + enhance Skill Gap progress bars",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: All user stories covered in Development",
-    "status": "completed"
+    "content": "AI Career Coach: Add Pro Tip sidebar + AI Disclaimer + Reset timer display",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: End-to-end testing with testing agent",
-    "status": "completed"
+    "content": "Add Share/Referral feature globally",
+    "status": "pending"
   },
   {
-    "content": "Phase 2: Fix minor issues - improve UX polish",
-    "status": "in_progress"
+    "content": "Test all features using screenshot tool",
+    "status": "pending"
   }
 ]

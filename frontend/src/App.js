@@ -20,6 +20,12 @@ import SavedJobsPage from './pages/SavedJobsPage';
 import ProfilePage from './pages/ProfilePage';
 import SettingsPage from './pages/SettingsPage';
 import JobAlertsPage from './pages/JobAlertsPage';
+import ApplicationsPage from './pages/ApplicationsPage';
+import InterviewPrepPage from './pages/InterviewPrepPage';
+import SalaryInsightsPage from './pages/SalaryInsightsPage';
+import SkillGapAnalyzerPage from './pages/SkillGapAnalyzerPage';
+import PricingPage from './pages/PricingPage';
+import ForgotPasswordPage from './pages/ForgotPasswordPage';
 
 import './App.css';
 
@@ -137,6 +143,20 @@ const AppRoutes = () => {
         <Route path="/job-alerts" element={
           <ProtectedRoute><JobAlertsPage /></ProtectedRoute>
         } />
+        <Route path="/applications" element={
+          <ProtectedRoute><ApplicationsPage /></ProtectedRoute>
+        } />
+        <Route path="/interview-prep" element={
+          <ProtectedRoute><InterviewPrepPage /></ProtectedRoute>
+        } />
+        <Route path="/salary-insights" element={
+          <ProtectedRoute><SalaryInsightsPage /></ProtectedRoute>
+        } />
+        <Route path="/skill-gap-analyzer" element={
+          <ProtectedRoute><SkillGapAnalyzerPage /></ProtectedRoute>
+        } />
+        <Route path="/pricing" element={<PricingPage />} />
+        <Route path="/forgot-password" element={<ForgotPasswordPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </AppShell>

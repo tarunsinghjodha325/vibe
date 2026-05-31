@@ -122,7 +122,14 @@ export default function LoginPage() {
               </button>
             </div>
             <div className="text-right">
-              <button type="button" className="text-xs text-orange-500 hover:text-orange-600">Forgot Password?</button>
+              <button
+                type="button"
+                onClick={() => navigate('/forgot-password')}
+                className="text-xs text-orange-500 hover:text-orange-600"
+                data-testid="forgot-password-link"
+              >
+                Forgot Password?
+              </button>
             </div>
             <button
               type="submit" disabled={loading}

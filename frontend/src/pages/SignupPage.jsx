@@ -1,12 +1,12 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
-import { Sparkles, User, Mail, Lock, Eye, EyeOff, Shield, Target, TrendingUp, FileText, Star, Upload } from 'lucide-react';
+import { Sparkles, User, Mail, Lock, Eye, EyeOff, Shield, Target, TrendingUp, FileText, Star, Upload, Moon, Sun } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { toast } from 'sonner';
 
 export default function SignupPage() {
   const navigate = useNavigate();
-  const { signup, uploadResume, pendingResume, setPendingResume } = useApp();
+  const { signup, uploadResume, pendingResume, setPendingResume, theme, toggleTheme } = useApp();
   const [fullName, setFullName] = useState('');
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -100,7 +100,20 @@ export default function SignupPage() {
       </div>
 
       {/* Right Panel - Form */}
-      <div className="bg-white flex items-center justify-center p-8 lg:p-12 overflow-y-auto">
+      <div className="bg-white flex items-center justify-center p-8 lg:p-12 overflow-y-auto relative">
+        {/* Dark/Light Toggle */}
+        <button
+          onClick={toggleTheme}
+          className="absolute top-6 right-6 p-2.5 rounded-xl border border-gray-200 hover:bg-gray-50 transition-colors duration-150"
+          data-testid="theme-toggle-signup"
+        >
+          {theme === 'light' ? (
+            <Moon className="w-5 h-5 text-gray-600" />
+          ) : (
+            <Sun className="w-5 h-5 text-gray-600" />
+          )}
+        </button>
+        
         <div className="w-full max-w-md animate-fade-in-up">
           {pendingResume && (
             <div className="mb-5 bg-green-50 border border-green-200 rounded-xl p-3 flex items-center gap-2">

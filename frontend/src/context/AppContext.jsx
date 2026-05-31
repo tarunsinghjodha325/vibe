@@ -20,6 +20,26 @@ export const AppProvider = ({ children }) => {
   const [loading, setLoading] = useState(true);
   // Pending resume upload (from landing page before signup)
   const [pendingResume, setPendingResume] = useState(null);
+  
+  // Dark/Light Mode
+  const [theme, setTheme] = useState(() => {
+    const savedTheme = localStorage.getItem('cv_theme');
+    if (savedTheme) return savedTheme;
+    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  });
+
+  useEffect(() => {
+    localStorage.setItem('cv_theme', theme);
+    if (theme === 'dark') {
+      document.documentElement.classList.add('dark');
+    } else {
+      document.documentElement.classList.remove('dark');
+    }
+  }, [theme]);
+
+  const toggleTheme = () => {
+    setTheme(prev => prev === 'light' ? 'dark' : 'light');
+  };
 
   const apiCall = useCallback(async (method, url, data = null, config = {}) => {
     const headers = token ? { Authorization: `Bearer ${token}` } : {};
@@ -170,6 +190,7 @@ export const AppProvider = ({ children }) => {
       resumeUploaded, onboardingComplete, savedJobs, appliedJobs,
       targetRole, setTargetRole, profile, setProfile,
       loading, pendingResume, setPendingResume,
+      theme, toggleTheme,
       login, signup, logout, uploadResume,
       spendCredits, completeOnboarding, updateTargetRole,
       refreshCredits, fetchMe, apiCall,
