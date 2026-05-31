@@ -1,38 +1,34 @@
 [
   {
-    "content": "Phase 1: Get Gemini integration playbook",
+    "content": "Phase 1: All POC tests completed",
     "status": "completed"
   },
   {
-    "content": "Phase 1: Create POC test script for resume parsing",
+    "content": "Phase 2: Design guidelines obtained",
     "status": "completed"
   },
   {
-    "content": "Phase 1: Test Gemini resume parsing POC",
+    "content": "Phase 2: Install backend & frontend dependencies",
     "status": "completed"
-  },
-  {
-    "content": "Phase 2: Get design guidelines from design agent",
-    "status": "in_progress"
-  },
-  {
-    "content": "Phase 2: Install backend dependencies",
-    "status": "pending"
-  },
-  {
-    "content": "Phase 2: Install frontend dependencies",
-    "status": "pending"
   },
   {
     "content": "Phase 2: Build backend (FastAPI + MongoDB + Gemini)",
-    "status": "pending"
+    "status": "completed"
   },
   {
     "content": "Phase 2: Build frontend (all 10+ screens)",
-    "status": "pending"
+    "status": "completed"
+  },
+  {
+    "content": "Phase 2: All user stories covered in Development",
+    "status": "in_progress"
   },
   {
     "content": "Phase 2: End-to-end testing with testing agent",
+    "status": "pending"
+  },
+  {
+    "content": "Phase 2: Fix bugs from testing",
     "status": "pending"
   }
 ]
